@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+.idea/
+.vscode/
+
+*.pkl
+data/*.json
+uploads/
+outputs/
+
+.DS_Store
+Thumbs.db
+*.log
+.env
+.trae/
+
+# 测试文件
+test.py
+test_request.json
+
+# 参考文档（可选）
+参考文档备份/
+测试数据/

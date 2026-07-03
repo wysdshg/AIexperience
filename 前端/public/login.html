@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI体验中心 - 登录</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-left">
+            <div class="brand-section">
+                <div class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">AI体验中心</span>
+                </div>
+                <h1>探索人工智能的无限可能</h1>
+                <p>人脸识别、声音复刻、语音合成、文字识别、情感分析</p>
+            </div>
+            <div class="features">
+                <div class="feature-item">
+                    <span class="feature-icon">🔍</span>
+                    <span>高精度人脸识别</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🎙️</span>
+                    <span>智能语音合成</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">📄</span>
+                    <span>OCR文字识别</span>
+                </div>
+            </div>
+            <button class="enter-btn" id="enter-btn">开始体验</button>
+        </div>
+
+        <div class="login-right" id="login-right">
+            <div class="form-container">
+                <div class="form-tabs">
+                    <button class="tab-btn active" data-tab="login">登录</button>
+                    <button class="tab-btn" data-tab="register">注册</button>
+                </div>
+
+                <div id="login-form" class="form-content active">
+                    <h2>欢迎回来</h2>
+                    <p class="form-subtitle">登录您的账号，体验AI功能</p>
+                    
+                    <div class="form-group">
+                        <label for="login-username">用户名</label>
+                        <input type="text" id="login-username" placeholder="请输入用户名" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="login-password">密码</label>
+                        <input type="password" id="login-password" placeholder="请输入密码" required>
+                        <span class="password-toggle" onclick="togglePassword('login-password')">👁️</span>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="remember-me">
+                            <span>记住我</span>
+                        </label>
+                        <a href="#" class="forgot-link">忘记密码？</a>
+                    </div>
+
+                    <button class="submit-btn" id="login-btn">登录</button>
+
+                    <div class="divider">
+                        <span>或</span>
+                    </div>
+
+                    <button class="guest-btn" id="guest-btn">游客模式进入</button>
+                </div>
+
+                <div id="register-form" class="form-content">
+                    <h2>创建账号</h2>
+                    <p class="form-subtitle">注册账号，开启AI之旅</p>
+                    
+                    <div class="form-group">
+                        <label for="register-username">用户名</label>
+                        <input type="text" id="register-username" placeholder="请输入用户名" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-email">邮箱</label>
+                        <input type="email" id="register-email" placeholder="请输入邮箱" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-password">密码</label>
+                        <input type="password" id="register-password" placeholder="请输入密码（至少6位）" required>
+                        <span class="password-toggle" onclick="togglePassword('register-password')">👁️</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="register-confirm">确认密码</label>
+                        <input type="password" id="register-confirm" placeholder="请再次输入密码" required>
+                        <span class="password-toggle" onclick="togglePassword('register-confirm')">👁️</span>
+                    </div>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="agree-terms" required>
+                        <span>我已阅读并同意<a href="#" class="terms-link">服务条款</a>和<a href="#" class="terms-link">隐私政策</a></span>
+                    </label>
+
+                    <button class="submit-btn" id="register-btn">注册</button>
+                </div>
+
+                <div class="message-area" id="message-area"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>
